@@ -1,27 +1,27 @@
-# RyTraveller 摄影作品集
+# RyTraveller Photography Portfolio
 
-中英双语的摄影作品集网站，采用深色视觉主题、固定侧边导航、可缩放的交互式世界与中国地图，以及可单独进入的旅行、人物和活动系列页面。
+A bilingual Chinese and English photography portfolio with a dark visual theme, fixed side navigation, zoomable interactive maps, and dedicated pages for travel, portraits, and events.
 
-## 本地预览
+## Preview locally
 
-直接在浏览器打开 `index.html`。项目为静态网站，无需安装依赖或构建。
+Open `index.html` in a browser. This is a static site with no build step or dependencies.
 
-## 目录
+## Project structure
 
-- `index.html`、`styles.css`、`app.js`：页面结构、样式与交互。
-- `content/site.js`：作品系列、封面、图片路径与地图点位。
-- `content/maps.js`、`assets/maps/`：本地地图矢量数据。
-- `content/zh-hans.js`、`content/en.js`：中英文界面内容。
-- `images/`：网站使用的图片副本。
-- `photos-source/`：本地选片原件目录，已加入 Git 忽略规则，不应提交。
-- `网站搭建交接说明.md`：网站结构与设计决策。
-- `照片筛选记录.md`、`封面与重点图速查.md`：选片与封面记录。
-- `UPDATES.md`：项目更新日志。
+- `index.html`, `styles.css`, and `app.js`: page structure, styling, and interactions.
+- `content/site.js`: project details, cover images, image paths, and map coordinates.
+- `content/maps.js` and `assets/maps/`: local vector map data.
+- `content/zh-hans.js` and `content/en.js`: Chinese and English interface text.
+- `images/`: image copies used by the website.
+- `photos-source/`: original photo selection files. This folder is excluded by Git and should not be committed.
+- `UPDATES.md`: project update log.
+- `网站搭建交接说明.md`: site structure and design decisions.
+- `照片筛选记录.md` and `封面与重点图速查.md`: photo selection and cover references.
 
-## 修改作品
+## Editing projects
 
-在 `content/site.js` 更新系列标题、封面或图片路径；照片文件名与相对路径需和 `images/` 中的实际文件一致。
+Update project titles, cover images, or image paths in `content/site.js`. Keep each image filename and relative path in sync with the files in `images/`.
 
-## 图片与隐私
+## Photo and privacy review
 
-网站展示的照片应先确认拍摄对象及监护人的许可。发布前检查照片、地点、学校信息和联系渠道是否适合公开。
+Before publishing, confirm that subjects or their guardians have approved the photos. Review images, locations, school details, and contact information to ensure they are suitable for public display.
