@@ -1,0 +1,22 @@
+# macOS and editor files
+.DS_Store
+
+# Build output (the portfolio template has no build step)
+dist/
+node_modules/
+
+# Keep camera originals separate; commit only web-ready photo exports
+images/originals/
+*.heic
+*.dng
+*.raw
+*.arw
+*.cr2
+*.cr3
+*.nef
+*.raf
+*.tif
+*.tiff
+
+# Local full-size selected photo copies; export web-sized images separately.
+/photos-source/

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RyTraveller — Photography</title>
+    <meta name="description" content="RyTraveller photography portfolio." />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#191d1b" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body id="top">
+    <aside class="site-sidebar" id="siteSidebar">
+      <a class="site-sidebar__brand" id="siteName" href="#top">RyTraveller</a>
+      <span class="site-sidebar__caption">PHOTOGRAPHY</span>
+      <nav class="site-nav" id="nav" aria-label="Primary"></nav>
+      <div class="lang-switch" id="langSwitch" role="group" aria-label="Language"></div>
+    </aside>
+
+    <div class="site-shell" id="siteShell">
+      <header class="hero" id="hero">
+        <div class="hero__media" id="heroMedia" aria-hidden="true">
+          <img id="heroImg" alt="" fetchpriority="high" decoding="async" />
+        </div>
+        <div class="hero__intro">
+          <span class="eyebrow" id="heroEyebrow"></span>
+          <h1 class="hero__name" id="heroName"></h1>
+          <p class="hero__tagline" id="heroTagline"></p>
+        </div>
+      </header>
+
+      <main id="main">
+        <section class="home-work" id="work" aria-labelledby="workLabel">
+          <div class="home-work__heading">
+            <p class="eyebrow" id="workLabel"></p>
+            <span>01 — 03</span>
+          </div>
+          <div class="home-grid" id="collections"></div>
+          <ol class="projects" id="projects" hidden></ol>
+        </section>
+        <section class="contact contact--small" id="contact" aria-label="Contact">
+          <span class="contact__label" id="contactLabel"></span>
+          <a class="contact__email" id="contactEmail" href="#"></a>
+          <ul class="social" id="social"></ul>
+        </section>
+      </main>
+      <footer class="footer" id="footer"></footer>
+    </div>
+
+    <div class="project-view" id="projectView" hidden></div>
+
+    <dialog class="lightbox" id="lightbox" aria-labelledby="galleryTitle">
+      <header class="lightbox__bar">
+        <div><span id="galleryTitle"></span><span class="lightbox__count" id="galleryCount" aria-live="polite"></span></div>
+        <div class="lightbox__tools">
+          <button id="galleryIndex" type="button" aria-expanded="false"></button>
+          <button id="galleryZoom" type="button" aria-pressed="false"></button>
+          <label class="lightbox__zoom-control">
+            <input id="galleryZoomRange" type="range" min="100" max="400" step="10" value="100" aria-label="Zoom level" disabled />
+            <output id="galleryZoomValue" for="galleryZoomRange">100%</output>
+          </label>
+          <button class="lightbox__close" type="button" autofocus></button>
+        </div>
+      </header>
+      <div class="lightbox__stage">
+        <button class="lightbox__nav -prev" type="button">‹</button>
+        <div class="lightbox__canvas" id="galleryCanvas">
+          <div class="lightbox__surface" id="gallerySurface">
+            <button class="lightbox__image-button" id="galleryImageButton" type="button"><img class="lightbox__img" alt="" draggable="false" /></button>
+          </div>
+          <p class="lightbox__error" id="galleryError" role="status" hidden></p>
+        </div>
+        <button class="lightbox__nav -next" type="button">›</button>
+      </div>
+      <footer class="lightbox__footer"><p class="lightbox__caption" id="galleryCaption"></p><div class="lightbox__thumbs" id="galleryThumbs"></div></footer>
+      <section class="lightbox__sheet" id="gallerySheet" aria-labelledby="gallerySheetTitle" hidden>
+        <h2 id="gallerySheetTitle"></h2><div class="photo-index" id="gallerySheetImages"></div>
+      </section>
+    </dialog>
+
+    <script src="content/site.js"></script>
+    <script src="content/en.js"></script>
+    <script src="content/zh-hans.js"></script>
+    <script src="content/maps.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
