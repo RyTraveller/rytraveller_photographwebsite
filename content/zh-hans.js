@@ -1,21 +1,21 @@
 window.PORTFOLIO_I18N = window.PORTFOLIO_I18N || {};
 window.PORTFOLIO_I18N["zh-hans"] = {
   meta: { title: "RyTraveller — 摄影作品集", description: "RyTraveller 摄影作品集：旅行、人物与现场。" },
-  nav: { home: "首页", scenery: "风景", people: "人物", sky: "日落", about: "关于" },
-  hero: { eyebrow: "摄影作品集", name: "RyTraveller", tagline: "在不同的地方，遇见生活的片刻。" },
+  nav: { home: "首页", scenery: "风景", people: "人物", sky: "日常", about: "关于" },
+  hero: { eyebrow: "摄影作品集", name: "RyTraveller", tagline: "人生如逆旅，我亦是行人" },
   labels: { work: "浏览作品", about: "关于", contact: "联系" },
   home: {
     travel: { title: "旅行与地方", meta: "在地图上探索", description: "从国家与城市进入旅程。" },
-    people: { title: "人物与现场", meta: "活动纪实", description: "运动、文化活动与舞台记录。" },
-    sky: { title: "日落与天空", meta: "光线与时间", description: "一天里短暂而变化的颜色。" },
+    people: { title: "人物与现场", meta: "活动纪实", description: "从起跑线到谢幕，快门一路没闲着。" },
+    sky: { title: "日常片刻", meta: "随手留存", description: "日出、云影，还有那些没打算拍却舍不得删的瞬间。" },
   },
   pages: {
     travel: { eyebrow: "TRAVEL ATLAS", title: "旅行与地方", intro: "选择地图上的国家，进入对应的照片系列。" },
     china: { eyebrow: "CHINA · FIELD NOTES", title: "中国旅途", intro: "选择地图上的城市与地区，浏览对应的旅程。" },
     people: { eyebrow: "PEOPLE & EVENTS", title: "人物与现场", intro: "按拍摄场合浏览：运动会、Harmony Week、Drama Showcase 与 Picnic Day。" },
-    sky: { eyebrow: "LIGHT & TIME", title: "日落与天空", intro: "关于海边、天空与一天将尽时的光。" },
-    peopleTravel: { title: "旅途中的人物", intro: "西班牙与新西兰旅程里的人物照片。" },
-    peopleEvents: { title: "活动现场", intro: "按拍摄场合浏览校园活动记录。" },
+    sky: { eyebrow: "EVERYDAY FRAMES", title: "日常片刻", intro: "从日出到街角，收集日常里不期而遇的光与瞬间。" },
+    peopleTravel: { title: "旅途中的人物", intro: "用镜头记下那时的我们，也记下路上遇见的人。" },
+    peopleEvents: { title: "活动现场", intro: "哨声、掌声、谢幕声——把现场高光时刻一个个收进镜头。" },
   },
   map: { world: "世界地图", china: "中国地图", locations: "个地点", index: "地点索引", open: "打开系列", back: "返回地图", credit: "地图数据 · Natural Earth" },
   projects: {
@@ -37,7 +37,7 @@ window.PORTFOLIO_I18N["zh-hans"] = {
     "people-picnic": { title: "Picnic Day" },
     "people-spain": { title: "西班牙 · 人物" },
     "people-new-zealand": { title: "新西兰 · 人物" },
-    sunsets: { title: "日落与天空" },
+    sunsets: { title: "日常片刻" },
   },
   ui: {
     back: "返回", ongoing: "进行中", close: "关闭", next: "下一个项目", gallery: "画廊模式",
