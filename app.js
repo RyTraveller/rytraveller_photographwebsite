@@ -617,7 +617,7 @@
     var map = el("div", "china-map");
     map.appendChild(atlasDrawing("china"));
     map.appendChild(el("span", "map-credit", (t.map && t.map.credit) || "Map data · Natural Earth"));
-    projects.forEach(function (p, index) {
+    projects.forEach(function (p) {
       var text = projectText(p.id);
       var pin = el("a", "china-pin");
       pin.href = "#/p/" + p.id;
@@ -626,7 +626,11 @@
       pin.style.top = point.y + "%";
       pin.setAttribute("aria-label", text.title || p.id);
       pin.setAttribute("title", text.title || p.id);
-      pin.appendChild(el("span", "china-pin__number", String(index + 1).padStart(2, "0")));
+      var location = localize(p.location);
+      var placeName = locale === "zh-hans"
+        ? location.split("·").pop().trim()
+        : location.split(",")[0].trim();
+      pin.appendChild(el("span", "china-pin__label", placeName));
       map.appendChild(pin);
     });
     makeMapZoomable(map);
