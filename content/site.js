@@ -73,8 +73,22 @@ window.PORTFOLIO_SITE = {
         "zh-hans": "西班牙",
         "en": "Spain"
       },
-      "coverImage": "images/albums/Spain/0527/Ry-43.jpg",
+      "coverImage": "images/albums/Spain/0517/Ry-7.jpg",
       "images": [
+        {
+          "src": "images/albums/Spain/0517/Ry-9.jpg",
+          "caption": {
+            "zh-hans": "2026年5月17日",
+            "en": "May 17, 2026"
+          }
+        },
+        {
+          "src": "images/albums/Spain/0517/Ry-7.jpg",
+          "caption": {
+            "zh-hans": "2026年5月17日",
+            "en": "May 17, 2026"
+          }
+        },
         {
           "src": "images/albums/Spain/0527/Ry-43.jpg",
           "caption": {
