@@ -811,22 +811,22 @@ window.PORTFOLIO_SITE = {
       "coverImage": "images/albums/Sunsets/Ry-35.jpg",
       "images": [
         {
-          "src": "images/albums/Sunsets/Ry-6.jpg"
-        },
-        {
-          "src": "images/albums/Sunsets/Ry-7.jpg"
-        },
-        {
           "src": "images/albums/Sunsets/Ry-18.jpg"
         },
         {
           "src": "images/albums/Sunsets/Ry-30.jpg"
         },
         {
+          "src": "images/albums/Sunsets/Ry-37.jpg"
+        },
+        {
           "src": "images/albums/Sunsets/Ry-36.jpg"
         },
         {
-          "src": "images/albums/Sunsets/Ry-37.jpg"
+          "src": "images/albums/Sunsets/Ry-7.jpg"
+        },
+        {
+          "src": "images/albums/Sunsets/Ry-6.jpg"
         }
       ]
     },
