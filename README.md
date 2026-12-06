@@ -18,6 +18,19 @@ Open `index.html` in a browser. This is a static site with no build step or depe
 - `网站搭建交接说明.md`: site structure and design decisions.
 - `照片筛选记录.md` and `封面与重点图速查.md`: photo selection and cover references.
 
+## Publish the website
+
+The repository stays private. Cloudflare Pages will publish only the files generated in `dist/`; project notes, README files, and original photo selections are not included.
+
+For a Cloudflare Pages project connected to this private GitHub repository, use:
+
+- Production branch: `main`
+- Build command: `sh scripts/build-public.sh`
+- Build output directory: `dist`
+- Framework preset: none
+
+Cloudflare will deploy new commits to `main` automatically. The site can use the free `*.pages.dev` address; a custom domain is optional.
+
 ## Editing projects
 
 Update project titles, cover images, or image paths in `content/site.js`. Keep each image filename and relative path in sync with the files in `images/`.
