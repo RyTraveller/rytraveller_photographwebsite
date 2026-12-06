@@ -1,18 +1,18 @@
 window.PORTFOLIO_I18N = window.PORTFOLIO_I18N || {};
 window.PORTFOLIO_I18N["zh-hans"] = {
-  meta: { title: "RyTraveller — 摄影作品集", description: "RyTraveller 摄影作品集：旅行、人物与现场。" },
+  meta: { title: "RyTraveller — 影像记录", description: "RyTraveller：记录旅途、人物与日常。" },
   nav: { home: "首页", scenery: "风景", people: "人物", sky: "日常", about: "关于" },
-  hero: { eyebrow: "摄影作品集", name: "RyTraveller", tagline: "人生如逆旅，我亦是行人" },
+  hero: { eyebrow: "影像记录", name: "RyTraveller", tagline: "人生如逆旅，我亦是行人" },
   labels: { work: "浏览作品", about: "关于", contact: "联系" },
   home: {
     travel: { title: "旅行与地方", meta: "在地图上探索", description: "从国家与城市进入旅程。" },
     people: { title: "人物与现场", meta: "活动纪实", description: "从起跑线到谢幕，快门一路没闲着。" },
-    sky: { title: "日常片刻", meta: "随手留存", description: "日出、云影，还有那些没打算拍却舍不得删的瞬间。" },
+    sky: { title: "日出", meta: "随手留存", description: "日出、云影，还有那些没打算拍却舍不得删的瞬间。" },
   },
   pages: {
     travel: { eyebrow: "TRAVEL ATLAS", title: "旅行与地方", intro: "选择地图上的国家，进入对应的照片系列。" },
     china: { eyebrow: "CHINA · FIELD NOTES", title: "中国旅途", intro: "选择地图上的城市与地区，浏览对应的旅程。" },
-    people: { eyebrow: "PEOPLE & EVENTS", title: "人物与现场", intro: "按拍摄场合浏览：运动会、Harmony Week、Drama Showcase 与 Picnic Day。" },
+    people: { eyebrow: "PEOPLE & EVENTS", title: "人物与现场", intro: "赛场上的冲刺、舞台上的谢幕、野餐时的笑声——现场的精彩，一帧都不落。" },
     sky: { eyebrow: "EVERYDAY FRAMES", title: "日常片刻", intro: "从日出到街角，收集日常里不期而遇的光与瞬间。" },
     peopleTravel: { title: "旅途中的人物", intro: "用镜头记下那时的我们，也记下路上遇见的人。" },
     peopleEvents: { title: "活动现场", intro: "哨声、掌声、谢幕声——把现场高光时刻一个个收进镜头。" },
@@ -37,7 +37,7 @@ window.PORTFOLIO_I18N["zh-hans"] = {
     "people-picnic": { title: "Picnic Day" },
     "people-spain": { title: "西班牙 · 人物" },
     "people-new-zealand": { title: "新西兰 · 人物" },
-    sunsets: { title: "日常片刻" },
+    sunsets: { title: "日出" },
   },
   ui: {
     back: "返回", ongoing: "进行中", close: "关闭", next: "下一个项目", gallery: "画廊模式",
@@ -47,9 +47,9 @@ window.PORTFOLIO_I18N["zh-hans"] = {
     home: "首页", scenery: "风景", people: "人物", contact: "联系", email: "邮件", instagram: "Instagram"
   },
   about: {
-    statement: "摄影作品集。",
+    statement: "记录旅途、人物与日常。",
     bio: "", heading: "关于", role: "", location: "", imageAlt: "", imageCaption: "", representation: "", sections: [],
-    metaTitle: "关于 — RyTraveller", metaDescription: "RyTraveller 摄影作品集简介。"
+    metaTitle: "关于 — RyTraveller", metaDescription: "了解 RyTraveller 的影像记录。"
   },
   footer: { rights: "© {year} RyTraveller" }
 };
