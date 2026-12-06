@@ -353,7 +353,7 @@
           about.metaTitle ||
           (about.heading || "About") +
             " — " +
-            ((t.hero && t.hero.name) || "Portfolio"),
+            ((t.hero && t.hero.name) || "RyTraveller"),
         description:
           about.metaDescription || about.statement || meta.description,
       };
@@ -448,7 +448,7 @@
     appendMiniContact(view);
     view.tabIndex = -1;
     view.setAttribute("role", "region");
-    view.setAttribute("aria-label", label || "Portfolio");
+    view.setAttribute("aria-label", label || "RyTraveller");
     setPageCovered(true);
     view.focus({ preventScroll: true });
     view.scrollTop = 0;
