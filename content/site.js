@@ -24,7 +24,7 @@ window.PORTFOLIO_SITE = {
           "src": "images/albums/New Zealand/South Island landscapes/IMG_6823.JPG"
         },
         {
-          "src": "images/albums/New Zealand/South Island landscapes/IMG_5728.JPG"
+          "src": "images/albums/New Zealand/South Island landscapes/IMG_5728.webp"
         },
         {
           "src": "images/albums/New Zealand/South Island landscapes/IMG_5746.JPG"
@@ -33,10 +33,10 @@ window.PORTFOLIO_SITE = {
           "src": "images/albums/New Zealand/South Island landscapes/IMG_6029.JPG"
         },
         {
-          "src": "images/albums/New Zealand/South Island landscapes/IMG_6446.JPG"
+          "src": "images/albums/New Zealand/South Island landscapes/IMG_6446.webp"
         },
         {
-          "src": "images/albums/New Zealand/South Island landscapes/IMG_6471.JPG"
+          "src": "images/albums/New Zealand/South Island landscapes/IMG_6471.webp"
         },
         {
           "src": "images/albums/New Zealand/South Island landscapes/IMG_6776.JPG"
@@ -48,7 +48,7 @@ window.PORTFOLIO_SITE = {
           "src": "images/albums/New Zealand/South Island landscapes/IMG_7014.JPG"
         },
         {
-          "src": "images/albums/New Zealand/Night sky/IMG_2157.JPG"
+          "src": "images/albums/New Zealand/Night sky/IMG_2157.webp"
         },
         {
           "src": "images/albums/New Zealand/People/IMG_6070.JPG"
@@ -73,52 +73,52 @@ window.PORTFOLIO_SITE = {
         "zh-hans": "西班牙",
         "en": "Spain"
       },
-      "coverImage": "images/albums/Spain/0517/Ry-7.jpg",
+      "coverImage": "images/albums/Spain/0517/Ry-7.webp",
       "images": [
         {
-          "src": "images/albums/Spain/0517/Ry-9.jpg",
+          "src": "images/albums/Spain/0517/Ry-9.webp",
           "caption": {
             "zh-hans": "2026年5月17日",
             "en": "May 17, 2026"
           }
         },
         {
-          "src": "images/albums/Spain/0517/Ry-7.jpg",
+          "src": "images/albums/Spain/0517/Ry-7.webp",
           "caption": {
             "zh-hans": "2026年5月17日",
             "en": "May 17, 2026"
           }
         },
         {
-          "src": "images/albums/Spain/0527/Ry-43.jpg",
+          "src": "images/albums/Spain/0527/Ry-43.webp",
           "caption": {
             "zh-hans": "2026年5月27日",
             "en": "May 27, 2026"
           }
         },
         {
-          "src": "images/albums/Spain/0518/Ry-8.jpg",
+          "src": "images/albums/Spain/0518/Ry-8.webp",
           "caption": {
             "zh-hans": "2026年5月18日",
             "en": "May 18, 2026"
           }
         },
         {
-          "src": "images/albums/Spain/0518/Ry-29.jpg",
+          "src": "images/albums/Spain/0518/Ry-29.webp",
           "caption": {
             "zh-hans": "2026年5月18日",
             "en": "May 18, 2026"
           }
         },
         {
-          "src": "images/albums/Spain/0518/Ry-35.jpg",
+          "src": "images/albums/Spain/0518/Ry-35.webp",
           "caption": {
             "zh-hans": "2026年5月18日",
             "en": "May 18, 2026"
           }
         },
         {
-          "src": "images/albums/Spain/0518-cont/Ry-18.jpg",
+          "src": "images/albums/Spain/0518-cont/Ry-18.webp",
           "caption": {
             "zh-hans": "2026年5月18日",
             "en": "May 18, 2026"
@@ -139,28 +139,28 @@ window.PORTFOLIO_SITE = {
           }
         },
         {
-          "src": "images/albums/Spain/0519-conti/Ry-8.jpg",
+          "src": "images/albums/Spain/0519-conti/Ry-8.webp",
           "caption": {
             "zh-hans": "2026年5月19日",
             "en": "May 19, 2026"
           }
         },
         {
-          "src": "images/albums/Spain/0522/Ry-2.jpg",
+          "src": "images/albums/Spain/0522/Ry-2.webp",
           "caption": {
             "zh-hans": "2026年5月22日",
             "en": "May 22, 2026"
           }
         },
         {
-          "src": "images/albums/Spain/0522/Ry-14.jpg",
+          "src": "images/albums/Spain/0522/Ry-14.webp",
           "caption": {
             "zh-hans": "2026年5月22日",
             "en": "May 22, 2026"
           }
         },
         {
-          "src": "images/albums/Spain/0522/Ry-16.jpg",
+          "src": "images/albums/Spain/0522/Ry-16.webp",
           "caption": {
             "zh-hans": "2026年5月22日",
             "en": "May 22, 2026"
@@ -174,35 +174,35 @@ window.PORTFOLIO_SITE = {
           }
         },
         {
-          "src": "images/albums/Spain/0522/Ry-21.jpg",
+          "src": "images/albums/Spain/0522/Ry-21.webp",
           "caption": {
             "zh-hans": "2026年5月22日",
             "en": "May 22, 2026"
           }
         },
         {
-          "src": "images/albums/Spain/0522/Ry-25.jpg",
+          "src": "images/albums/Spain/0522/Ry-25.webp",
           "caption": {
             "zh-hans": "2026年5月22日",
             "en": "May 22, 2026"
           }
         },
         {
-          "src": "images/albums/Spain/0523/Ry-7.jpg",
+          "src": "images/albums/Spain/0523/Ry-7.webp",
           "caption": {
             "zh-hans": "2026年5月23日",
             "en": "May 23, 2026"
           }
         },
         {
-          "src": "images/albums/Spain/0523/Ry-10.jpg",
+          "src": "images/albums/Spain/0523/Ry-10.webp",
           "caption": {
             "zh-hans": "2026年5月23日",
             "en": "May 23, 2026"
           }
         },
         {
-          "src": "images/albums/Spain/0523/Ry-11.jpg",
+          "src": "images/albums/Spain/0523/Ry-11.webp",
           "caption": {
             "zh-hans": "2026年5月23日",
             "en": "May 23, 2026"
@@ -223,14 +223,14 @@ window.PORTFOLIO_SITE = {
           }
         },
         {
-          "src": "images/albums/Spain/0524/Ry-53.jpg",
+          "src": "images/albums/Spain/0524/Ry-53.webp",
           "caption": {
             "zh-hans": "2026年5月24日",
             "en": "May 24, 2026"
           }
         },
         {
-          "src": "images/albums/Spain/0524/Ry-54.jpg",
+          "src": "images/albums/Spain/0524/Ry-54.webp",
           "caption": {
             "zh-hans": "2026年5月24日",
             "en": "May 24, 2026"
@@ -251,42 +251,42 @@ window.PORTFOLIO_SITE = {
           }
         },
         {
-          "src": "images/albums/Spain/0525/Ry-17.jpg",
+          "src": "images/albums/Spain/0525/Ry-17.webp",
           "caption": {
             "zh-hans": "2026年5月25日",
             "en": "May 25, 2026"
           }
         },
         {
-          "src": "images/albums/Spain/0525/Ry-22.jpg",
+          "src": "images/albums/Spain/0525/Ry-22.webp",
           "caption": {
             "zh-hans": "2026年5月25日",
             "en": "May 25, 2026"
           }
         },
         {
-          "src": "images/albums/Spain/0525/Ry-48.jpg",
+          "src": "images/albums/Spain/0525/Ry-48.webp",
           "caption": {
             "zh-hans": "2026年5月25日",
             "en": "May 25, 2026"
           }
         },
         {
-          "src": "images/albums/Spain/0526/Ry-4.jpg",
+          "src": "images/albums/Spain/0526/Ry-4.webp",
           "caption": {
             "zh-hans": "2026年5月26日",
             "en": "May 26, 2026"
           }
         },
         {
-          "src": "images/albums/Spain/0526/Ry-36.jpg",
+          "src": "images/albums/Spain/0526/Ry-36.webp",
           "caption": {
             "zh-hans": "2026年5月26日",
             "en": "May 26, 2026"
           }
         },
         {
-          "src": "images/albums/Spain/0526/Ry-37.jpg",
+          "src": "images/albums/Spain/0526/Ry-37.webp",
           "caption": {
             "zh-hans": "2026年5月26日",
             "en": "May 26, 2026"
@@ -307,7 +307,7 @@ window.PORTFOLIO_SITE = {
           }
         },
         {
-          "src": "images/albums/Spain/0527/Ry-11.jpg",
+          "src": "images/albums/Spain/0527/Ry-11.webp",
           "caption": {
             "zh-hans": "2026年5月27日",
             "en": "May 27, 2026"
@@ -321,7 +321,7 @@ window.PORTFOLIO_SITE = {
           }
         },
         {
-          "src": "images/albums/Spain/0527/Ry-30.jpg",
+          "src": "images/albums/Spain/0527/Ry-30.webp",
           "caption": {
             "zh-hans": "2026年5月27日",
             "en": "May 27, 2026"
@@ -335,21 +335,21 @@ window.PORTFOLIO_SITE = {
           }
         },
         {
-          "src": "images/albums/Spain/0529/Ry-7.jpg",
+          "src": "images/albums/Spain/0529/Ry-7.webp",
           "caption": {
             "zh-hans": "2026年5月29日",
             "en": "May 29, 2026"
           }
         },
         {
-          "src": "images/albums/Spain/0529/Ry-10.jpg",
+          "src": "images/albums/Spain/0529/Ry-10.webp",
           "caption": {
             "zh-hans": "2026年5月29日",
             "en": "May 29, 2026"
           }
         },
         {
-          "src": "images/albums/Spain/0529/Ry-16.jpg",
+          "src": "images/albums/Spain/0529/Ry-16.webp",
           "caption": {
             "zh-hans": "2026年5月29日",
             "en": "May 29, 2026"
@@ -377,7 +377,7 @@ window.PORTFOLIO_SITE = {
           }
         },
         {
-          "src": "images/albums/Spain/0530/Ry-55.jpg",
+          "src": "images/albums/Spain/0530/Ry-55.webp",
           "caption": {
             "zh-hans": "2026年5月30日",
             "en": "May 30, 2026"
@@ -398,14 +398,14 @@ window.PORTFOLIO_SITE = {
           }
         },
         {
-          "src": "images/albums/Spain/0531-0601/Ry-22.jpg",
+          "src": "images/albums/Spain/0531-0601/Ry-22.webp",
           "caption": {
             "zh-hans": "2026年5月31日",
             "en": "May 31, 2026"
           }
         },
         {
-          "src": "images/albums/Spain/0531-0601/Ry-27.jpg",
+          "src": "images/albums/Spain/0531-0601/Ry-27.webp",
           "caption": {
             "zh-hans": "2026年5月31日",
             "en": "May 31, 2026"
@@ -425,13 +425,13 @@ window.PORTFOLIO_SITE = {
         "zh-hans": "澳大利亚 · 悉尼",
         "en": "Sydney, Australia"
       },
-      "coverImage": "images/albums/Sydney/Coast/IMG_4324.JPG",
+      "coverImage": "images/albums/Sydney/Coast/IMG_4324.webp",
       "images": [
         {
-          "src": "images/albums/Sydney/Coast/IMG_4324.JPG"
+          "src": "images/albums/Sydney/Coast/IMG_4324.webp"
         },
         {
-          "src": "images/albums/Sydney/Coast/IMG_4288.JPG"
+          "src": "images/albums/Sydney/Coast/IMG_4288.webp"
         }
       ],
       "map": {
@@ -447,13 +447,13 @@ window.PORTFOLIO_SITE = {
         "zh-hans": "河南 · 开封",
         "en": "Kaifeng, Henan"
       },
-      "coverImage": "images/albums/China/Kaifeng-Wansui Mountain/Kaifeng-3.jpg",
+      "coverImage": "images/albums/China/Kaifeng-Wansui Mountain/Kaifeng-3.webp",
       "images": [
         {
-          "src": "images/albums/China/Kaifeng-Wansui Mountain/Kaifeng-3.jpg"
+          "src": "images/albums/China/Kaifeng-Wansui Mountain/Kaifeng-3.webp"
         },
         {
-          "src": "images/albums/China/Kaifeng-Wansui Mountain/Kaifeng-5.jpg"
+          "src": "images/albums/China/Kaifeng-Wansui Mountain/Kaifeng-5.webp"
         }
       ],
       "map": {
@@ -475,13 +475,13 @@ window.PORTFOLIO_SITE = {
           "src": "images/albums/China/Tengchong/Tengchong-25.jpg"
         },
         {
-          "src": "images/albums/China/Tengchong/Tengchong-19.jpg"
+          "src": "images/albums/China/Tengchong/Tengchong-19.webp"
         },
         {
-          "src": "images/albums/China/Tengchong/Tengchong-39.jpg"
+          "src": "images/albums/China/Tengchong/Tengchong-39.webp"
         },
         {
-          "src": "images/albums/China/Tengchong/Tengchong-42.jpg"
+          "src": "images/albums/China/Tengchong/Tengchong-42.webp"
         }
       ],
       "map": {
@@ -497,13 +497,13 @@ window.PORTFOLIO_SITE = {
         "zh-hans": "重庆",
         "en": "Chongqing"
       },
-      "coverImage": "images/albums/China/Chongqing/Ry-2.jpg",
+      "coverImage": "images/albums/China/Chongqing/Ry-2.webp",
       "images": [
         {
-          "src": "images/albums/China/Chongqing/Ry-2.jpg"
+          "src": "images/albums/China/Chongqing/Ry-2.webp"
         },
         {
-          "src": "images/albums/China/Chongqing/Ry-2-2.jpg"
+          "src": "images/albums/China/Chongqing/Ry-2-2.webp"
         }
       ],
       "map": {
@@ -519,13 +519,13 @@ window.PORTFOLIO_SITE = {
         "zh-hans": "广东 · 广州",
         "en": "Guangzhou, Guangdong"
       },
-      "coverImage": "images/albums/China/Guangzhou/Ry-3.jpg",
+      "coverImage": "images/albums/China/Guangzhou/Ry-3.webp",
       "images": [
         {
-          "src": "images/albums/China/Guangzhou/Ry-3.jpg"
+          "src": "images/albums/China/Guangzhou/Ry-3.webp"
         },
         {
-          "src": "images/albums/China/Guangzhou/Ry-2.jpg"
+          "src": "images/albums/China/Guangzhou/Ry-2.webp"
         }
       ],
       "map": {
@@ -541,10 +541,10 @@ window.PORTFOLIO_SITE = {
         "zh-hans": "浙江 · 杭州",
         "en": "Hangzhou, Zhejiang"
       },
-      "coverImage": "images/albums/China/Hangzhou-WestLake-Yunqi-Huxueyan/Ry-11.jpg",
+      "coverImage": "images/albums/China/Hangzhou-WestLake-Yunqi-Huxueyan/Ry-11.webp",
       "images": [
         {
-          "src": "images/albums/China/Hangzhou-WestLake-Yunqi-Huxueyan/Ry-11.jpg",
+          "src": "images/albums/China/Hangzhou-WestLake-Yunqi-Huxueyan/Ry-11.webp",
           "caption": {
             "zh-hans": "西湖 · 云栖 · 胡雪岩",
             "en": "West Lake · Yunqi · Hu Xueyan"
@@ -558,77 +558,77 @@ window.PORTFOLIO_SITE = {
           }
         },
         {
-          "src": "images/albums/China/Hangzhou-Lingyin/Ry-3.jpg",
+          "src": "images/albums/China/Hangzhou-Lingyin/Ry-3.webp",
           "caption": {
             "zh-hans": "灵隐寺",
             "en": "Lingyin Temple"
           }
         },
         {
-          "src": "images/albums/China/Hangzhou-Lingyin/Ry-6.jpg",
+          "src": "images/albums/China/Hangzhou-Lingyin/Ry-6.webp",
           "caption": {
             "zh-hans": "灵隐寺",
             "en": "Lingyin Temple"
           }
         },
         {
-          "src": "images/albums/China/Hangzhou-Lingyin/Ry-12.jpg",
+          "src": "images/albums/China/Hangzhou-Lingyin/Ry-12.webp",
           "caption": {
             "zh-hans": "灵隐寺",
             "en": "Lingyin Temple"
           }
         },
         {
-          "src": "images/albums/China/Hangzhou-Lingyin/Ry-13.jpg",
+          "src": "images/albums/China/Hangzhou-Lingyin/Ry-13.webp",
           "caption": {
             "zh-hans": "灵隐寺",
             "en": "Lingyin Temple"
           }
         },
         {
-          "src": "images/albums/China/Hangzhou-WestLake-Yunqi-Huxueyan/Ry-1.jpg",
+          "src": "images/albums/China/Hangzhou-WestLake-Yunqi-Huxueyan/Ry-1.webp",
           "caption": {
             "zh-hans": "西湖 · 云栖 · 胡雪岩",
             "en": "West Lake · Yunqi · Hu Xueyan"
           }
         },
         {
-          "src": "images/albums/China/Hangzhou-WestLake-Yunqi-Huxueyan/Ry-2.jpg",
+          "src": "images/albums/China/Hangzhou-WestLake-Yunqi-Huxueyan/Ry-2.webp",
           "caption": {
             "zh-hans": "西湖 · 云栖 · 胡雪岩",
             "en": "West Lake · Yunqi · Hu Xueyan"
           }
         },
         {
-          "src": "images/albums/China/Hangzhou-WestLake-Yunqi-Huxueyan/Ry-3.jpg",
+          "src": "images/albums/China/Hangzhou-WestLake-Yunqi-Huxueyan/Ry-3.webp",
           "caption": {
             "zh-hans": "西湖 · 云栖 · 胡雪岩",
             "en": "West Lake · Yunqi · Hu Xueyan"
           }
         },
         {
-          "src": "images/albums/China/Hangzhou-WestLake-Yunqi-Huxueyan/Ry-8.jpg",
+          "src": "images/albums/China/Hangzhou-WestLake-Yunqi-Huxueyan/Ry-8.webp",
           "caption": {
             "zh-hans": "西湖 · 云栖 · 胡雪岩",
             "en": "West Lake · Yunqi · Hu Xueyan"
           }
         },
         {
-          "src": "images/albums/China/Hangzhou-WestLake-Yunqi-Huxueyan/Ry-13.jpg",
+          "src": "images/albums/China/Hangzhou-WestLake-Yunqi-Huxueyan/Ry-13.webp",
           "caption": {
             "zh-hans": "西湖 · 云栖 · 胡雪岩",
             "en": "West Lake · Yunqi · Hu Xueyan"
           }
         },
         {
-          "src": "images/albums/China/Hangzhou-WestLake-Yunqi-Huxueyan/Ry-14.jpg",
+          "src": "images/albums/China/Hangzhou-WestLake-Yunqi-Huxueyan/Ry-14.webp",
           "caption": {
             "zh-hans": "西湖 · 云栖 · 胡雪岩",
             "en": "West Lake · Yunqi · Hu Xueyan"
           }
         },
         {
-          "src": "images/albums/China/Hangzhou-WestLake-Yunqi-Huxueyan/Ry-17.jpg",
+          "src": "images/albums/China/Hangzhou-WestLake-Yunqi-Huxueyan/Ry-17.webp",
           "caption": {
             "zh-hans": "西湖 · 云栖 · 胡雪岩",
             "en": "West Lake · Yunqi · Hu Xueyan"
@@ -642,7 +642,7 @@ window.PORTFOLIO_SITE = {
           }
         },
         {
-          "src": "images/albums/China/Hangzhou-WestLake-Yunqi-Huxueyan/Ry-24.jpg",
+          "src": "images/albums/China/Hangzhou-WestLake-Yunqi-Huxueyan/Ry-24.webp",
           "caption": {
             "zh-hans": "西湖 · 云栖 · 胡雪岩",
             "en": "West Lake · Yunqi · Hu Xueyan"
@@ -662,10 +662,10 @@ window.PORTFOLIO_SITE = {
         "zh-hans": "湖北 · 武汉",
         "en": "Wuhan, Hubei"
       },
-      "coverImage": "images/albums/China/Wuhan/Ry-5.jpg",
+      "coverImage": "images/albums/China/Wuhan/Ry-5.webp",
       "images": [
         {
-          "src": "images/albums/China/Wuhan/Ry-5.jpg"
+          "src": "images/albums/China/Wuhan/Ry-5.webp"
         }
       ],
       "map": {
@@ -681,13 +681,13 @@ window.PORTFOLIO_SITE = {
         "zh-hans": "湖北 · 阳新",
         "en": "Yangxin, Hubei"
       },
-      "coverImage": "images/albums/China/Hubei-Yangxin/Ry-1.jpg",
+      "coverImage": "images/albums/China/Hubei-Yangxin/Ry-1.webp",
       "images": [
         {
-          "src": "images/albums/China/Hubei-Yangxin/Ry-1.jpg"
+          "src": "images/albums/China/Hubei-Yangxin/Ry-1.webp"
         },
         {
-          "src": "images/albums/China/Hubei-Yangxin/Ry-2.jpg"
+          "src": "images/albums/China/Hubei-Yangxin/Ry-2.webp"
         },
         {
           "src": "images/albums/China/Hubei-Yangxin/Ry-6.jpg"
@@ -706,10 +706,10 @@ window.PORTFOLIO_SITE = {
         "zh-hans": "安徽 · 铜陵",
         "en": "Tongling, Anhui"
       },
-      "coverImage": "images/albums/China/Tongling/Ry-1.jpg",
+      "coverImage": "images/albums/China/Tongling/Ry-1.webp",
       "images": [
         {
-          "src": "images/albums/China/Tongling/Ry-1.jpg"
+          "src": "images/albums/China/Tongling/Ry-1.webp"
         },
         {
           "src": "images/albums/China/Tongling/Ry-5.jpg"
@@ -728,13 +728,13 @@ window.PORTFOLIO_SITE = {
         "zh-hans": "安徽 · 九华山",
         "en": "Jiuhua Mountain, Anhui"
       },
-      "coverImage": "images/albums/China/Jiuhua Mountain/Ry-15.jpg",
+      "coverImage": "images/albums/China/Jiuhua Mountain/Ry-15.webp",
       "images": [
         {
-          "src": "images/albums/China/Jiuhua Mountain/Ry-15.jpg"
+          "src": "images/albums/China/Jiuhua Mountain/Ry-15.webp"
         },
         {
-          "src": "images/albums/China/Jiuhua Mountain/Ry-14.jpg"
+          "src": "images/albums/China/Jiuhua Mountain/Ry-14.webp"
         }
       ],
       "map": {
@@ -750,10 +750,10 @@ window.PORTFOLIO_SITE = {
         "zh-hans": "校园活动",
         "en": "School event"
       },
-      "coverImage": "images/albums/People/School sports/Athletic Carnival-34.jpg",
+      "coverImage": "images/albums/People/School sports/Athletic Carnival-34.webp",
       "images": [
         {
-          "src": "images/albums/People/School sports/Athletic Carnival-34.jpg"
+          "src": "images/albums/People/School sports/Athletic Carnival-34.webp"
         },
         {
           "src": "images/albums/People/School sports/Athletic Carnival-2.jpg"
@@ -768,13 +768,13 @@ window.PORTFOLIO_SITE = {
         "zh-hans": "校园活动",
         "en": "School event"
       },
-      "coverImage": "images/albums/People/School activities/RYL01186.jpg",
+      "coverImage": "images/albums/People/School activities/RYL01186.webp",
       "images": [
         {
-          "src": "images/albums/People/School activities/RYL01186.jpg"
+          "src": "images/albums/People/School activities/RYL01186.webp"
         },
         {
-          "src": "images/albums/People/School activities/RYL01222.jpg"
+          "src": "images/albums/People/School activities/RYL01222.webp"
         }
       ]
     },
@@ -822,25 +822,25 @@ window.PORTFOLIO_SITE = {
         "zh-hans": "精选系列",
         "en": "Selected series"
       },
-      "coverImage": "images/albums/Sunsets/Ry-35.jpg",
+      "coverImage": "images/albums/Sunsets/Ry-35.webp",
       "images": [
         {
           "src": "images/albums/Sunsets/Ry-18.jpg"
         },
         {
-          "src": "images/albums/Sunsets/Ry-30.jpg"
+          "src": "images/albums/Sunsets/Ry-30.webp"
         },
         {
-          "src": "images/albums/Sunsets/Ry-37.jpg"
+          "src": "images/albums/Sunsets/Ry-37.webp"
         },
         {
           "src": "images/albums/Sunsets/Ry-36.jpg"
         },
         {
-          "src": "images/albums/Sunsets/Ry-7.jpg"
+          "src": "images/albums/Sunsets/Ry-7.webp"
         },
         {
-          "src": "images/albums/Sunsets/Ry-6.jpg"
+          "src": "images/albums/Sunsets/Ry-6.webp"
         }
       ]
     },
@@ -870,7 +870,7 @@ window.PORTFOLIO_SITE = {
           }
         },
         {
-          "src": "images/albums/Spain/0522/Ry-16.jpg",
+          "src": "images/albums/Spain/0522/Ry-16.webp",
           "caption": {
             "zh-hans": "2026年5月22日",
             "en": "May 22, 2026"
